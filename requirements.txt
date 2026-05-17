@@ -1,0 +1,4 @@
+customtkinter>=5.2.0
+tkinterdnd2>=0.3.0
+PyMuPDF>=1.23.0,<1.24.0
+pyinstaller>=6.0.0
